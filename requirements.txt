@@ -1,0 +1,12 @@
+# Dev environment
+pip
+autopep8
+
+# Project dependencies
+requests
+beautifulsoup4
+selenium
+
+# Career Test App dependencies
+# Nota: tkinter, json, webbrowser já vêm incluídos no Python
+
