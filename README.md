@@ -1,6 +1,6 @@
-# 🎯 Talentos - Teste de Aptidão e Carreira
+# 🎯 Carreira Perfeita - Teste de Aptidão Profissional
 
-Uma aplicação interativa que ajuda jovens a descobrir o seu potencial de carreira através de um teste de aptidão personalizado com busca automática de empregos reais.
+Uma aplicação moderna e intuitiva que ajuda jovens a descobrir o seu potencial de carreira através de um teste de aptidão personalizado com busca automática de empregos reais. Design inspirado em [carreira-perfeita.lovable.app](https://carreira-perfeita.lovable.app/).
 
 ## ✨ Funcionalidades
 
@@ -15,10 +15,13 @@ Uma aplicação interativa que ajuda jovens a descobrir o seu potencial de carre
 - **Resultados reais** com salários, localizações e links diretos
 
 ### 🎨 Interface Moderna
-- **Design amigável** e intuitivo
-- **Barra de progresso** visual
-- **Navegação fácil** entre perguntas
-- **Cores e emojis** para melhor experiência
+- **Design moderno** inspirado em carreira-perfeita.lovable.app
+- **Paleta de cores profissional** (#007bff, #28a745, tons neutros)
+- **Tipografia Segoe UI** para melhor legibilidade
+- **Layout limpo** com flat design
+- **Barra de progresso visual** estilizada
+- **Navegação intuitiva** entre perguntas
+- **Botões com efeitos hover** e cursor pointer
 
 ## 🚀 Como Usar
 
